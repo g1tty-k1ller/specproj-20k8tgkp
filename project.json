@@ -1,6 +1,6 @@
 {
-  ""name"": ""specproj-20k8tgkp"",
-  ""goal"": ""ETL pipeline for feature flags"",
-  ""language"": ""go"",
-  ""template"": ""go-service""
+    "name":  "specproj-20k8tgkp",
+    "goal":  "ETL pipeline for feature flags",
+    "language":  "go",
+    "template":  "go-service"
 }
